@@ -5,8 +5,6 @@ I'm designing a small rocket engine that runs on kerosene and liquid oxygen. It'
 
 **The engine**
 
-The idea
-
 I wanted to keep it as simple as I could. I first tried a version printed in one piece, with kerosene running through the walls to cool it, but channels that small are really hard to clean and inspect. Then I had a version that bolted together from 42 pieces, and most of those were just seals, screws and fittings.
 
 This one has 16. Only two of them need to be machined: the steel head, and the copper chamber with the nozzle. The rest are parts you can buy, like the bolts, the spark plug and the temperature probes.
